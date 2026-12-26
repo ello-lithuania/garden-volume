@@ -1,0 +1,28 @@
+name: Test and build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python3 tests/test_all.py
+      - uses: snapcore/action-build@v1
+        id: build
+      - name: Install and run the snap
+        run: |
+          sudo snap install --dangerous "${{ steps.build.outputs.snap }}"
+          garden-volume bed 2.4 1.2 30 --bag 50
+          garden-volume pot 30 22 28 --quantity 6 --bag 40
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garden-volume-snap
+          path: ${{ steps.build.outputs.snap }}

@@ -1,0 +1,27 @@
+name: garden-volume
+base: core24
+version: '1.0.0'
+summary: Soil, compost and mulch volume for beds and pots
+description: |
+  Works out how many litres of soil, compost, mulch or gravel a rectangular
+  bed, a round bed or a pot takes, and how many bags to buy. It also tells how
+  large an area a given volume covers.
+
+  The tool works offline and needs no permissions. Made by sodybai.lt, a
+  Lithuanian shop for home and garden.
+website: https://sodybai.lt/
+source-code: https://github.com/ello-lithuania/garden-volume
+issues: https://github.com/ello-lithuania/garden-volume/issues
+contact: info@sodybai.lt
+license: MIT
+grade: stable
+confinement: strict
+
+apps:
+  garden-volume:
+    command: bin/garden-volume
+
+parts:
+  garden-volume:
+    plugin: python
+    source: .

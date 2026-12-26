@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garden-volume"
+version = "1.0.0"
+description = "Soil, compost and mulch volume for beds and pots"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "sodybai.lt", email = "info@sodybai.lt" }]
+
+[project.urls]
+Homepage = "https://sodybai.lt/"
+Source = "https://github.com/ello-lithuania/garden-volume"
+
+[project.scripts]
+garden-volume = "garden_volume.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
