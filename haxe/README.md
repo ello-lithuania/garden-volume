@@ -13,4 +13,4 @@ Inputs that make no sense throw a `haxe.Exception` instead of giving a wrong num
 
 Source: https://github.com/ello-lithuania/garden-volume
 
-Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden. MIT licence.
+Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden, including [raised beds](https://sodybai.lt/produkto-kategorija/pakeltos-lysves/) (in Lithuanian). MIT licence.
