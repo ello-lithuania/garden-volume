@@ -34,12 +34,13 @@ class Test {
 		ok(GardenVolume.bags(100, 50) == 2, "2 bags");
 		ok(GardenVolume.bags(101, 50) == 3, "3 bags");
 		ok(GardenVolume.bags(GardenVolume.bed(0.1, 0.3, 10) * 10, 3) == 10, "no extra bag");
-		for (bad in [0, -1, Math.NaN, Math.POSITIVE_INFINITY]) {
-			refused(() -> GardenVolume.bed(bad, 1, 1), "bed " + bad);
-			refused(() -> GardenVolume.roundBed(1, bad), "round bed " + bad);
-			refused(() -> GardenVolume.pot(1, bad, 1), "pot " + bad);
-			refused(() -> GardenVolume.bags(1, bad), "bags " + bad);
-			refused(() -> GardenVolume.covers(bad, 1), "covers " + bad);
+		// Named, because PHP 8.5 warns when NaN is turned into text.
+		for (name => bad in ["zero" => 0.0, "negative" => -1.0, "NaN" => Math.NaN, "infinity" => Math.POSITIVE_INFINITY]) {
+			refused(() -> GardenVolume.bed(bad, 1, 1), "bed " + name);
+			refused(() -> GardenVolume.roundBed(1, bad), "round bed " + name);
+			refused(() -> GardenVolume.pot(1, bad, 1), "pot " + name);
+			refused(() -> GardenVolume.bags(1, bad), "bags " + name);
+			refused(() -> GardenVolume.covers(bad, 1), "covers " + name);
 		}
 		refused(() -> GardenVolume.bags(1e12, 1), "too many bags");
 		Sys.println(failures == 0 ? "ok" : failures + " failed");
