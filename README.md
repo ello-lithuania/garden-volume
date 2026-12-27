@@ -35,4 +35,8 @@ void main()
 }
 ```
 
+## Rust library
+
+The same calculations for Rust programs are in [`rust/`](rust/).
+
 Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden. MIT licence.

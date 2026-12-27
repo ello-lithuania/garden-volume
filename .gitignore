@@ -10,3 +10,5 @@ dub.selections.json
 *.exe
 *.pdb
 garden-volume-test-*
+/rust/target/
+/rust/Cargo.lock

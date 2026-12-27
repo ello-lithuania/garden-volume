@@ -1,0 +1,14 @@
+[package]
+name = "garden-volume"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.65"
+description = "Soil, compost and mulch volumes for raised beds and pots"
+homepage = "https://sodybai.lt/"
+repository = "https://github.com/ello-lithuania/garden-volume"
+documentation = "https://docs.rs/garden-volume"
+license = "MIT"
+readme = "README.md"
+keywords = ["garden", "soil", "compost", "mulch", "volume"]
+categories = ["mathematics"]
+authors = ["sodybai.lt"]
