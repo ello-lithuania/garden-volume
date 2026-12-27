@@ -3,7 +3,7 @@ description: "Substrate volume of garden beds and pots in litres, bags needed an
 url: https://sodybai.lt/
 repository: https://github.com/ello-lithuania/garden-volume.git
 repository_info:
-  path: c
+  path: c/garden-volume
 issues: https://github.com/ello-lithuania/garden-volume/issues
 license: MIT
 tags:
