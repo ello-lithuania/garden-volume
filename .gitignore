@@ -12,3 +12,5 @@ dub.selections.json
 garden-volume-test-*
 /rust/target/
 /rust/Cargo.lock
+/clojure/target/
+/clojure/.cpcache/
