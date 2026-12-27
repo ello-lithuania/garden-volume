@@ -1,6 +1,6 @@
 [package]
 name = "ello-lithuania/garden-volume"
-version = "1.0.0"
+version = "1.0.1"
 description = "Soil, compost and mulch volume for beds and pots"
 license = "MIT"
 license-file = "LICENSE"

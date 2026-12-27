@@ -26,4 +26,4 @@ The tool is a few plain Python files that run on the `python/python` package. It
 
 Source: https://github.com/ello-lithuania/garden-volume
 
-Made for sodybai.lt, a Lithuanian shop for gardens and homesteads.
+Made for [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for gardens and homesteads.
