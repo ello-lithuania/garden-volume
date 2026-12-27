@@ -1,0 +1,19 @@
+version: "1.0.0"
+description: "Substrate volume of garden beds and pots in litres, bags needed and area covered. Plain C99, no allocations."
+url: https://sodybai.lt/
+repository: https://github.com/ello-lithuania/garden-volume.git
+repository_info:
+  path: c
+issues: https://github.com/ello-lithuania/garden-volume/issues
+license: MIT
+tags:
+  - garden
+  - irrigation
+  - soil
+dependencies:
+  idf: ">=5.0"
+files:
+  exclude:
+    - "test/**/*"
+examples:
+  - path: ./examples/basic

@@ -1,0 +1,4 @@
+dependencies:
+  ello-lithuania/garden-volume:
+    version: "^1.0.0"
+    override_path: "../../../"
