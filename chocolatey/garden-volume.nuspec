@@ -4,9 +4,9 @@
     <id>garden-volume</id>
     <version>1.0.0</version>
     <title>Garden Volume (soil, compost and mulch calculator)</title>
-    <authors>sodybai.lt</authors>
+    <authors>ello-lithuania</authors>
     <owners>ello-lithuania</owners>
-    <projectUrl>https://sodybai.lt/</projectUrl>
+    <projectUrl>https://github.com/ello-lithuania/garden-volume</projectUrl>
     <projectSourceUrl>https://github.com/ello-lithuania/garden-volume</projectSourceUrl>
     <packageSourceUrl>https://github.com/ello-lithuania/garden-volume/tree/main/chocolatey</packageSourceUrl>
     <docsUrl>https://github.com/ello-lithuania/garden-volume#readme</docsUrl>
@@ -22,7 +22,7 @@
 - `garden-volume pot 30 22 28 --quantity 6 --bag 40` - six pots
 - `garden-volume covers 1000 5` - the area 1000 litres cover at 5 cm
 
-The tool needs no network access. Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian garden and homestead shop. MIT licence.</description>
+The tool needs no network access. MIT licence.</description>
     <releaseNotes>https://github.com/ello-lithuania/garden-volume/releases</releaseNotes>
   </metadata>
   <files>
