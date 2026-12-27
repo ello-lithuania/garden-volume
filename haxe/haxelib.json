@@ -1,0 +1,20 @@
+{
+	"name": "garden-volume",
+	"url": "https://sodybai.lt/",
+	"license": "MIT",
+	"tags": [
+		"garden",
+		"soil",
+		"math",
+		"calculator",
+		"cross"
+	],
+	"description": "Soil, compost and mulch volumes for raised beds and pots. No dependencies.",
+	"version": "1.0.0",
+	"classPath": "src/",
+	"releasenote": "First version.",
+	"contributors": [
+		"ellolt"
+	],
+	"dependencies": {}
+}
