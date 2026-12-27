@@ -1,0 +1,10 @@
+site_name: Garden volume guide
+site_description: How to work out soil, compost, mulch and gravel for beds and pots
+site_url: https://garden-volume.readthedocs.io/en/latest/
+repo_url: https://github.com/ello-lithuania/garden-volume
+theme: readthedocs
+exclude_docs: requirements.txt
+nav:
+  - Overview: index.md
+  - Beds and pots: guide.md
+  - Python library: library.md
