@@ -1,0 +1,24 @@
+name: Wasmer package
+
+on:
+  push:
+    paths: ["wasmer/**", "src/**", ".github/workflows/wasmer.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: wasmer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: wasmerio/setup-wasmer@v3.1
+      - run: mkdir app && cp -r ../src/garden_volume app/ && cp ../LICENSE .
+      - run: wasmer --version && wasmer package build --out /tmp/p.webc . && ls -l /tmp/p.webc
+      - run: |
+          wasmer run . -- bed 2.4 1.2 30 --bag 50 | tee /tmp/out.txt
+          grep -F "864 litres" /tmp/out.txt
