@@ -49,4 +49,8 @@ void main()
 
 The same calculations for Rust programs are in [`rust/`](rust/).
 
+## Windows program
+
+`choco install garden-volume` once the package is approved, or the zip from the [releases](https://github.com/ello-lithuania/garden-volume/releases). The source is in [`chocolatey/`](chocolatey/).
+
 Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden. MIT licence.

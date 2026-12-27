@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>garden-volume</id>
+    <version>1.0.0</version>
+    <title>Garden Volume (soil, compost and mulch calculator)</title>
+    <authors>sodybai.lt</authors>
+    <owners>ello-lithuania</owners>
+    <projectUrl>https://sodybai.lt/</projectUrl>
+    <projectSourceUrl>https://github.com/ello-lithuania/garden-volume</projectSourceUrl>
+    <packageSourceUrl>https://github.com/ello-lithuania/garden-volume/tree/main/chocolatey</packageSourceUrl>
+    <docsUrl>https://github.com/ello-lithuania/garden-volume#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/ello-lithuania/garden-volume/issues</bugTrackerUrl>
+    <licenseUrl>https://github.com/ello-lithuania/garden-volume/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>garden soil compost mulch raised-bed calculator cli</tags>
+    <summary>Works out how much soil, compost, mulch or gravel a bed or pot takes.</summary>
+    <description>Small offline command line tool that works out how much soil, compost, mulch or gravel a bed or pot takes.
+
+- `garden-volume bed 2.4 1.2 30 --bag 50` - a raised bed (metres, metres, centimetres) in 50 litre bags
+- `garden-volume round 1.5 5` - a round bed
+- `garden-volume pot 30 22 28 --quantity 6 --bag 40` - six pots
+- `garden-volume covers 1000 5` - the area 1000 litres cover at 5 cm
+
+The tool needs no network access. Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian garden and homestead shop. MIT licence.</description>
+    <releaseNotes>https://github.com/ello-lithuania/garden-volume/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

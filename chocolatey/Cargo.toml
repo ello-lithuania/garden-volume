@@ -1,0 +1,19 @@
+[package]
+name = "garden-volume-cli"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Works out how much soil, compost, mulch or gravel a bed or pot takes."
+license = "MIT"
+repository = "https://github.com/ello-lithuania/garden-volume"
+
+[[bin]]
+name = "garden-volume"
+path = "src/main.rs"
+
+[dependencies]
+garden-volume = { path = "../rust" }
+
+[profile.release]
+strip = true
+lto = true
