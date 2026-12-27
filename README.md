@@ -20,4 +20,19 @@ $ garden-volume covers 1000 5
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## D library
+
+The same calculations for D programs: `dub add garden-volume`.
+
+```d
+import garden_volume;
+import std.stdio;
+
+void main()
+{
+    immutable litres = bed(2.4, 1.2, 30); // metres, metres, centimetres
+    writefln("%.0f litres, %d bags of 50 litres", litres, bags(litres, 50));
+}
+```
+
 Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden. MIT licence.
