@@ -14,3 +14,4 @@ garden-volume-test-*
 /rust/Cargo.lock
 /clojure/target/
 /clojure/.cpcache/
+/java/target/
