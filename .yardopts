@@ -1,0 +1,5 @@
+--readme ruby/README.md
+--markup markdown
+--title "garden-volume for Ruby"
+--no-private
+ruby/lib/**/*.rb
