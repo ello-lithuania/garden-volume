@@ -1,0 +1,16 @@
+Package: gardenvolume
+Type: Package
+Title: Soil Volume for Raised Beds and Plant Pots
+Version: 1.0.0
+Authors@R: c(
+    person("Justas", "Arbatauskis", email = "info@sodybai.lt", role = c("aut", "cre")),
+    person("Sodybai.lt", role = "cph"))
+Description: Calculates how many litres of soil, compost or mulch a rectangular bed,
+    a round bed or a tapered pot needs, how many bags to buy and what
+    area a given amount covers. The calculations come from the garden
+    calculator work done for <https://sodybai.lt/>.
+License: MIT + file LICENSE
+URL: https://sodybai.lt/, https://github.com/ello-lithuania/garden-volume
+BugReports: https://github.com/ello-lithuania/garden-volume/issues
+Encoding: UTF-8
+Language: en-GB

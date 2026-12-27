@@ -1,0 +1,8 @@
+library(gardenvolume)
+stopifnot(all.equal(bed_volume(2.4, 1.2, 30), 864))
+stopifnot(bags_needed(864, 50) == 18, bags_needed(100, 50) == 2)
+stopifnot(all.equal(round_bed_volume(2, 10), pi * 100))
+stopifnot(all.equal(pot_volume(20, 20, 10), pi))
+stopifnot(all.equal(area_covered(200, 5), 4))
+stopifnot(inherits(try(bed_volume(0, 1, 10), silent = TRUE), "try-error"))
+stopifnot(inherits(try(bags_needed(10, Inf), silent = TRUE), "try-error"))

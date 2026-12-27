@@ -20,6 +20,16 @@ $ garden-volume covers 1000 5
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## R package
+
+```r
+install.packages("gardenvolume", repos = c("https://ello-lithuania.r-universe.dev", "https://cloud.r-project.org"))
+library(gardenvolume)
+litres <- bed_volume(2.4, 1.2, 30)   # 864 litres
+bags_needed(litres, 50)               # 18 bags
+pot_volume(30, 20, 28)                # litres in one pot
+```
+
 ## D library
 
 The same calculations for D programs: `dub add garden-volume`.
