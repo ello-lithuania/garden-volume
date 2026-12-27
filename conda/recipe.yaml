@@ -1,0 +1,49 @@
+context:
+  version: "1.0.0"
+
+package:
+  name: garden-volume
+  version: ${{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script: python -m pip install . --no-deps --no-build-isolation -vv
+  python:
+    entry_points:
+      - garden-volume = garden_volume.cli:main
+
+requirements:
+  host:
+    - python >=3.9
+    - pip
+    - setuptools >=61
+  run:
+    - python >=3.9
+
+tests:
+  - python:
+      imports:
+        - garden_volume
+        - garden_volume.cli
+  - script:
+      - garden-volume --help
+      - python tests/test_all.py
+    files:
+      source:
+        - tests/
+
+about:
+  homepage: https://sodybai.lt/
+  repository: https://github.com/ello-lithuania/garden-volume
+  documentation: https://github.com/ello-lithuania/garden-volume#readme
+  license: MIT
+  license_file: LICENSE
+  summary: Work out how much soil, compost, mulch or gravel a bed or pot takes
+  description: |
+    Works out the volume of soil, compost, mulch or gravel for rectangular beds, round beds and pots, as a Python library and a command.
+
+    Made by [sodybai.lt](https://sodybai.lt/), a Lithuanian shop for home and garden, including [raised beds](https://sodybai.lt/produkto-kategorija/pakeltos-lysves/) (in Lithuanian).
