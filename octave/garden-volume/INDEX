@@ -1,0 +1,7 @@
+garden-volume >> Soil volume for raised beds and plant pots
+Volume calculations
+ bed_volume
+ round_bed_volume
+ pot_volume
+ bags_needed
+ area_covered

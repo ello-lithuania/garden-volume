@@ -1,0 +1,13 @@
+Name: garden-volume
+Version: 1.0.0
+Date: 2026-12-27
+Author: Justas Arbatauskis
+Maintainer: Justas Arbatauskis (https://sodybai.lt/)
+Title: Soil volume for raised beds and plant pots
+Description: Calculate how many litres of soil, compost or mulch a rectangular bed, a
+ round bed or a tapered pot needs, how many bags to buy and what area an
+ amount covers.
+Categories: Units
+License: MIT
+Url: https://sodybai.lt/
+Depends: octave (>= 7.1.0)
